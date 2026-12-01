@@ -1,7 +1,5 @@
 # Trabalho de Conclusão de Curso - Proposta de Trabalho
 
-## Documentos
-
 ::: {.downloads}
 [**Monografia**<span>PDF</span>](arquivos/monografia.pdf)
 [**Pôster**<span>PDF</span>](arquivos/poster.pdf)
