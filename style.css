@@ -239,6 +239,66 @@ a:hover {
   color: #0e4464;
 }
 
+.downloads {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.downloads p {
+  display: contents;
+}
+
+.downloads a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  padding: 0.7rem 0.9rem;
+  line-height: 1.4;
+  border: 1px solid var(--border-soft);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  background: #fff;
+  text-decoration: none;
+  color: #172638;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.downloads a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(17, 25, 40, 0.1);
+}
+
+.downloads a span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+details {
+  margin-bottom: 1rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  background: var(--bg-soft);
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+blockquote {
+  padding: 0.6rem 1rem;
+  border-left: 4px solid var(--accent-soft);
+  background: var(--bg-soft);
+  border-radius: 6px;
+}
+
+blockquote p:last-child {
+  margin-bottom: 0;
+}
+
 @keyframes rise-in {
   from {
     opacity: 0;

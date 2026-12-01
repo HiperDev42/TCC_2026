@@ -1,14 +1,10 @@
-title: "TCC - Proposta"
 lang: pt-BR
 author:
   - "Felipe Kelemen Bernardino"
-date: "2026-04-19"
 keywords:
-  - sotaques regionais
-  - processamento de fala
-  - aprendizado profundo
+  - curriculum learning
+  - complexidade textual
+  - modelos de linguagem
+  - fine-tuning
+  - inferência textual
 title-prefix: "USP"
-toc: true
-header-includes:
-  - |
-    <meta name="description" content="Proposta de TCC sobre identificacao de sotaques regionais no portugues brasileiro." />

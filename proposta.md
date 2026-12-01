@@ -1,3 +1,11 @@
+---
+pagetitle: "TCC - Proposta"
+date: "2026-04-19"
+description-meta: "Proposta de TCC (abril de 2026) sobre complexidade textual e curriculum learning no treinamento de modelos de linguagem."
+---
+
+> Esta é a proposta original, de abril de 2026. A versão final do trabalho está na [página principal](index.html).
+
 # Trabalho de Conclusão de Curso - Proposta de Trabalho
 
 ## Título
