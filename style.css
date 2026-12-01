@@ -275,30 +275,6 @@ a:hover {
   color: var(--text-muted);
 }
 
-details {
-  margin-bottom: 1rem;
-  padding: 0.6rem 1rem;
-  border: 1px solid var(--border-soft);
-  border-radius: 10px;
-  background: var(--bg-soft);
-}
-
-summary {
-  cursor: pointer;
-  font-weight: 700;
-}
-
-blockquote {
-  padding: 0.6rem 1rem;
-  border-left: 4px solid var(--accent-soft);
-  background: var(--bg-soft);
-  border-radius: 6px;
-}
-
-blockquote p:last-child {
-  margin-bottom: 0;
-}
-
 @keyframes rise-in {
   from {
     opacity: 0;

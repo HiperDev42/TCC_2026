@@ -1,8 +1,8 @@
 
 # Nome dos arquivos
-PAGES=dist/index.html dist/proposta.html
+SRC=proposta.md
 PDFS=$(patsubst arquivos/%,dist/arquivos/%,$(wildcard arquivos/*.pdf))
-OUT=$(PAGES) dist/style.css $(PDFS)
+OUT=dist/index.html dist/style.css $(PDFS)
 CSS=style.css
 META=metadata.yml
 TEMPLATE=template.html
@@ -19,11 +19,11 @@ all: build
 # Gerar HTML a partir do Markdown
 build: $(OUT)
 
-# Sumário só na proposta (a página principal é curta)
-dist/proposta.html: PANDOC_FLAGS=--toc
+dist/index.html: $(SRC) $(TEMPLATE) $(CSS) $(META) $(BEFORE) | dist
+	pandoc $(SRC) -o $@ --standalone --template=$(TEMPLATE) --css=$(CSS) --metadata-file=$(META) --include-before-body=$(BEFORE)
 
-dist/%.html: %.md $(TEMPLATE) $(CSS) $(META) $(BEFORE) | dist
-	pandoc $< -o $@ --standalone $(PANDOC_FLAGS) --template=$(TEMPLATE) --css=$(CSS) --metadata-file=$(META) --include-before-body=$(BEFORE)
+dist/%.css: %.css | dist
+	cp $< $@
 
 dist/arquivos/%.pdf: arquivos/%.pdf | dist
 	mkdir -p dist/arquivos
@@ -34,9 +34,6 @@ pdfs:
 	cp $(MONOGRAFIA)/main.pdf arquivos/monografia.pdf
 	cp $(MONOGRAFIA)/poster/poster.pdf arquivos/poster.pdf
 	cp $(MONOGRAFIA)/apresentacao/apresentacao.pdf arquivos/apresentacao.pdf
-
-dist/%.css: %.css | dist
-	cp $< $@
 
 dist:
 	mkdir -p $@
@@ -54,5 +51,5 @@ rebuild: clean build
 
 # Watch (recompila automaticamente ao salvar)
 watch:
-	while inotifywait -e close_write index.md proposta.md $(CSS) $(META) $(TEMPLATE); do make build; done
+	while inotifywait -e close_write $(SRC) $(CSS) $(META) $(TEMPLATE); do make build; done
 

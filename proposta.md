@@ -1,12 +1,13 @@
----
-pagetitle: "TCC - Proposta"
-date: "2026-04-19"
-description-meta: "Proposta de TCC (abril de 2026) sobre complexidade textual e curriculum learning no treinamento de modelos de linguagem."
----
-
-> Esta é a proposta original, de abril de 2026. A versão final do trabalho está na [página principal](index.html).
-
 # Trabalho de Conclusão de Curso - Proposta de Trabalho
+
+## Documentos
+
+::: {.downloads}
+[**Monografia**<span>PDF</span>](arquivos/monografia.pdf)
+[**Pôster**<span>PDF</span>](arquivos/poster.pdf)
+[**Apresentação**<span>PDF</span>](arquivos/apresentacao.pdf)
+[**Código**<span>GitHub</span>](https://github.com/HiperDev42/CurriculumLearning)
+:::
 
 ## Título
 
